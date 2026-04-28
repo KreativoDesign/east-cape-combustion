@@ -222,7 +222,7 @@ export default defineConfig({
   },
   server: {
     port: 3000,
-    strictPort: false, // Will find next available port if 3000 is busy
+    strictPort: false,
     host: true,
     allowedHosts: [
       ".manuspre.computer",
@@ -233,6 +233,11 @@ export default defineConfig({
       "localhost",
       "127.0.0.1",
     ],
+    hmr: {
+      protocol: "wss",
+      host: "3000-ie8ano0nxvrq7tg4xssv9-acbae698.us2.manus.computer",
+      port: 3000,
+    },
     fs: {
       strict: true,
       deny: ["**/.*"],
