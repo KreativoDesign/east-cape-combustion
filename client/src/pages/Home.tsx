@@ -37,17 +37,7 @@ export default function Home() {
         <div className="container flex items-center justify-between py-3 md:py-4">
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-md flex items-center justify-center" style={{backgroundColor: '#C62828'}}>
-              <Flame className="w-6 h-6" style={{color: 'white'}} />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-sm md:text-base text-white" style={{color: isScrolled ? '#2c3e50' : 'white'}}>
-                EAST CAPE COMBUSTION
-              </span>
-              <span className="text-xs text-white/60" style={{color: isScrolled ? '#95a5a6' : 'rgba(255,255,255,0.6)'}}>
-                ENGINEERING EXCELLENCE DELIVERED NATIONWIDE
-              </span>
-            </div>
+            <img src="/manus-storage/ECOMBUSLOGOTRANSPARENT_b1b96b38.png" alt="East Cape Combustion" className="h-12 w-auto" />
           </div>
 
           {/* Navigation Links */}
@@ -76,8 +66,8 @@ export default function Home() {
       {/* ===== HERO SECTION ===== */}
       <section
         id="home"
-        className="relative w-full pt-20 pb-12 flex items-center justify-center overflow-hidden"
-        style={{minHeight: '500px'}}
+        className="relative w-full pb-12 flex items-center justify-center overflow-hidden"
+        style={{minHeight: '600px', paddingTop: '100px'}}
       >
         {/* Background Image with Overlay */}
         <div
